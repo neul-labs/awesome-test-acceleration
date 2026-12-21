@@ -40,6 +40,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 ## Test selection and impact analysis
 
 - [Ekstazi](https://github.com/gliga/ekstazi) - Regression test selection tool for Java that runs only the tests affected by code changes since the last run.
+- [Nx](https://github.com/nrwl/nx) - Monorepo build tool that runs tests only for projects affected by a change and caches their results.
 - [pytest-picked](https://github.com/anapaulagomes/pytest-picked) - pytest plugin that runs tests related to files changed according to Git.
 - [pytest-testmon](https://github.com/tarpas/pytest-testmon) - pytest plugin that tracks which code each test executes and selects only tests affected by changed files.
 
